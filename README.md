@@ -186,3 +186,12 @@ Is always welcome.  As mentioned above, the [community edition](https://github.c
 
 ## License
 This project falls under the MIT license.
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [3b1b/manim](https://github.com/3b1b/manim), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/3b1b/manim
